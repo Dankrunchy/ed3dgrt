@@ -1,0 +1,6 @@
+[submodule "submodules/otk-pyoptix"]
+	path = submodules/otk-pyoptix
+	url = https://github.com/NVIDIA/otk-pyoptix.git
+[submodule "submodules/simple-knn"]
+	path = submodules/simple-knn
+	url = https://gitlab.inria.fr/bkerbl/simple-knn.git

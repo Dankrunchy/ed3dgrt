@@ -1,0 +1,45 @@
+# Partially Copied from https://github.com/nerfstudio-project/gsplat/blob/main/.gitignore
+
+# Visual Studio Code configs.
+.vscode/
+
+# C/C++ binary files
+*.so
+*.o
+
+# build folders
+build/
+bin/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Temporary folder/files
+tmp/
+tmp.*
+tmp_*/
+tmp_*.*
+
+# log files
+*.log
+
+# OptiX SDK files
+submodules/NVIDIA*
+
+# datasets linked folder
+datasets
+datasets/
+
+# evaluation and training runs
+output/

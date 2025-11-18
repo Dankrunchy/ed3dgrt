@@ -1,0 +1,15 @@
+pip<=25.2
+setuptools
+tqdm
+numpy
+cuda-python
+cupy-cuda12x
+torch==2.8.0
+torchvision
+tensorboard
+opencv-python
+matplotlib
+plyfile
+imageio
+pyexr
+dearpygui

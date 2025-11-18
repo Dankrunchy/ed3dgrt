@@ -1,0 +1,28 @@
+name: gaussian_raytracing
+channels:
+  - defaults
+  - nvidia/label/cuda-12.8.1
+dependencies:
+  - python>=3.10.0
+  - pip<=25.2
+  - setuptools
+  - tqdm
+  - numpy
+  - matplotlib
+  - imageio
+  - cmake
+  - cuda-libraries-dev=12.8.1
+  - cuda-nvcc=12.8
+  - cuda-nvtx=12.8
+  - cuda-cupti=12.8
+  - cuda-cudart=12.8
+  - pip:
+    - cuda-python
+    - cupy-cuda12x
+    - torch==2.8.0
+    - torchvision
+    - tensorboard
+    - opencv-python
+    - plyfile
+    - pyexr
+    - dearpygui
